@@ -154,6 +154,7 @@ public class LCSAnalyzer {
         if (recursiveSuccess) {
             results.append("Recursivo:\n");
             results.append("  - Comprimento LCS: ").append(recursiveResult).append("\n");
+            results.append("  - Maior Subsequência: '").append(lcsSequence).append("'\n");
             results.append("  - Tempo: ").append(recursiveTime / 1_000_000.0).append(" ms\n");
             results.append("  - Chamadas recursivas: ").append(String.format("%,d", this.recursiveCalls)).append("\n");
         } else {
@@ -162,7 +163,7 @@ public class LCSAnalyzer {
         
         results.append("\nProgramação Dinâmica:\n");
         results.append("  - Comprimento LCS: ").append(lcsLength).append("\n");
-        results.append("  - Subsequência: '").append(lcsSequence).append("'\n");
+        results.append("  - Maior Subsequência: '").append(lcsSequence).append("'\n");
         results.append("  - Tempo: ").append(dpTime / 1_000_000.0).append(" ms\n");
         results.append("  - Operações: ").append(String.format("%,d", this.dpOperations)).append("\n");
         
