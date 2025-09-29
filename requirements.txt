@@ -1,0 +1,9 @@
+# Requisitos para o projeto LCS (Longest Common Subsequence)
+# Este projeto usa apenas bibliotecas padrão do Python
+
+# Para análise de performance e visualização (opcional)
+matplotlib>=3.5.0
+numpy>=1.21.0
+
+# Para geração de relatórios (opcional)
+pandas>=1.3.0
